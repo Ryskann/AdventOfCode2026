@@ -83,8 +83,6 @@ def looking_for_all_possible_results_fitting_on_screen(
         current_result: int,
         first_loop: bool = False
         ):
-    if current_result <= 0 and not first_loop:
-        return
     for operation in operations:
         new_result = operation(current_result)
         if new_result >= 10 ** screen_limit: # result does not fit screen_size 
